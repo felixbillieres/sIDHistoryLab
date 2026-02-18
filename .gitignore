@@ -1,0 +1,16 @@
+# Vagrant runtime state
+.vagrant/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs
+*.log
